@@ -1,0 +1,1 @@
+{"name":"Lumen Gallery","short_name":"Lumen","description":"A private photo gallery","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#17151f","theme_color":"#17151f","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}

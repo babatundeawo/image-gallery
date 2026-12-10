@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Lumen Gallery: your private photo collection</title>
+<meta name="description" content="Organise, search and view your photos privately in your browser, even offline.">
+<meta name="theme-color" content="#17151f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><strong>Lumen</strong><button id="install" hidden>Install</button><button id="theme">Light / Dark</button><button id="add" class="primary">Add photos</button></header>
+<main>
+<h1>Your moments, beautifully kept.</h1>
+<p>Photos stay on this device. Nothing is sent to a server.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="Search title, tag or category" aria-label="Search images">
+<select id="filter" aria-label="Filter by category"><option value="">All categories</option></select>
+<button id="favs" aria-pressed="false">Favourites</button>
+</div>
+<p id="status" role="status"></p>
+<div id="grid"></div>
+<p class="hint">On iPhone: open in Safari, tap Share, then Add to Home Screen.</p>
+</main>
+<dialog id="upload" aria-label="Add photos">
+<h2>Add photos</h2>
+<label>Category <select id="cat"></select></label>
+<label>Tags, separated by commas <input id="tags"></label>
+<label>JPG, PNG or WebP <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+<button id="cancel">Close</button>
+</dialog>
+<dialog id="box" aria-label="Photo viewer">
+<div id="stage"><img id="big" alt=""></div>
+<p id="caption"></p>
+<div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="zoom">Zoom</button><button id="fav">Favourite</button><a id="save" class="btn">Download</a><button id="del">Delete</button><button id="close">Close</button></div>
+</dialog>
+</body>
+</html>
